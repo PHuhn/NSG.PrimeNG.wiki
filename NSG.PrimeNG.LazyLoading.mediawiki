@@ -13,7 +13,7 @@ meant to be used as extension methods.
 ----
 
 
-=== Helpers.LazyOrderBy( this System.Linq.IQueryable&lt;T&gt;, NSG.PrimeNG.LazyLoading.LazyLoadEvent ) ===
+=== LazyOrderBy( this System.Linq.IQueryable&lt;T&gt;, NSG.PrimeNG.LazyLoading.LazyLoadEvent ) ===
 Sort this IQueryable, with:
 * sortField and
 * sortOrder 1=asc -1=desc
@@ -34,7 +34,7 @@ IQueryable query of T (with sort applied)
 
 ----
 
-=== Helpers.LazySkipTake( this System.Linq.IQueryable&lt;T&gt;, NSG.PrimeNG.LazyLoading.LazyLoadEvent ) ===
+=== LazySkipTake( this System.Linq.IQueryable&lt;T&gt;, NSG.PrimeNG.LazyLoading.LazyLoadEvent ) ===
 Skip forward in the database and take n # of rows
 Note: 'OrderBy' must be called before the method 'Skip'.
 ==== Example ====
@@ -53,7 +53,7 @@ IQueryable query of T (with skip/take applied)
 
 ----
 
-=== Helpers.LazyFilters( this System.Linq.IQueryable&lt;T&gt;, NSG.PrimeNG.LazyLoading.LazyLoadEvent ) ===
+=== LazyFilters( this System.Linq.IQueryable&lt;T&gt;, NSG.PrimeNG.LazyLoading.LazyLoadEvent ) ===
  Apply filter to an IQueryable from PrimeNG request.
  Filter:
   key of the dictionary is the field name,
@@ -74,7 +74,7 @@ IQueryable query of T (with filters applied)
 
 ----
 
-=== Helpers.LazyDynamicFilterExpression&lt;TEntityt&gt;(System.String,System.String,System.String,System.Type) ===
+=== LazyDynamicFilterExpression&lt;TEntityt&gt;(System.String,System.String,System.String,System.Type) ===
 A private method to create an expression dynamically given a generic entity, and a propertyName, operator and value.
 
 ==== Parameters ====
@@ -93,7 +93,7 @@ An expression that can be used for querying data sets
 
 ----
 
-=== Helpers.AsType(System.String,System.Type) ===
+=== AsType(System.String,System.Type) ===
 A private method to extract this string value as the passed in object type
 ==== Parameters ====
 ===== value =====
