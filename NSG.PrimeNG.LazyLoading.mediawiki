@@ -13,7 +13,7 @@ meant to be used as extension methods.
 ----
 
 
-=== Helpers.LazyOrderBy``1(System.Linq.IQueryable{``0},NSG.PrimeNG.LazyLoading.LazyLoadEvent) ===
+=== Helpers.LazyOrderBy( this System.Linq.IQueryable&lt;T&gt;, NSG.PrimeNG.LazyLoading.LazyLoadEvent ) ===
 Sort this IQueryable, with:
 * sortField and
 * sortOrder 1=asc -1=desc
@@ -36,7 +36,7 @@ IQueryable query of T (with sort applied)
 
 ----
 
-=== Helpers.LazySkipTake``1(System.Linq.IQueryable{``0},NSG.PrimeNG.LazyLoading.LazyLoadEvent) ===
+=== Helpers.LazySkipTake( this System.Linq.IQueryable&lt;T&gt;, NSG.PrimeNG.LazyLoading.LazyLoadEvent ) ===
 Skip forward in the database and take n # of rows
 ==== Example ====
 This sample shows how to call this method, where _incidentQuery is IQueryable of Incident:
@@ -56,7 +56,7 @@ IQueryable query of T (with skip/take applied)
 
 ----
 
-=== Helpers.LazyFilters``1(System.Linq.IQueryable{``0},NSG.PrimeNG.LazyLoading.LazyLoadEvent) ===
+=== Helpers.LazyFilters( this System.Linq.IQueryable&lt;T&gt;, NSG.PrimeNG.LazyLoading.LazyLoadEvent ) ===
  Apply filter to an IQueryable from PrimeNG request.
  Filter:
   key of the dictionary is the field name,
@@ -78,15 +78,14 @@ IQueryable query of T (with filters applied)
 ----
 
 === Helpers.LazyDynamicFilterExpression``1(System.String,System.String,System.String,System.Type) ===
- A method to create an expression dynamically given a generic entity,
- and a propertyName, operator and value.
+A method to create an expression dynamically given a generic entity, and a propertyName, operator and value.
 
 ==== Parameters ====
 ===== propertyName =====
 The string value of the property.
 ===== op =====
 
-    An string with all the possible operations we want to support.
+An string with all the possible operations we want to support.
 ===== value =====
 A string representation of the value.
 ===== valueType =====
@@ -110,17 +109,14 @@ The value, as the specified type
 PrimeNG structure, used by lazy loading feature.
 Class LazyLoadEvent ported from PrimeNG to this library.
 Generally, populated by the PrimeNG filter feature.
-first record #
-# of rows to return (page size)
-Sort field
-1 = asc, -1 = desc
-multiSortMeta, not implemented
-key of the dictionary is the field name,
-object is value(s) and match mode
-globalFilter, not implemented
+=== Properties ===
+* filters: key of the dictionary is the field name, object is value(s) and match mode  
+* first: first record #  
+* globalFilter: globalFilter, not implemented  
+* multiSortMeta: multiSortMeta, not implemented  
+* rows: # of rows to return (page size)  
+* sortField: Sort field  
+* sortOrder: 1 = asc, -1 = desc  
 
-----
-
-=== LazyLoadEvent.ToString ===
-Returns a string that represents of the current object.
-Overrides of default 'to string'
+=== Methods ===
+* LazyLoadEvent.ToString: Returns a string that represents of the current object.  Overrides of default 'to string'
