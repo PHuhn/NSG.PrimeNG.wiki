@@ -17,14 +17,12 @@ meant to be used as extension methods.
 Sort this IQueryable, with:
 * sortField and
 * sortOrder 1=asc -1=desc
+Note: 'OrderBy' must be called before the method 'Skip'.
 ==== Example ====
 This sample shows how to call this method, where _incidentQuery is IQueryable of Incident:
   JavaScriptSerializer _jsSlzr = new JavaScriptSerializer();
   _loadEvent = (LazyLoadEvent) _jsSlzr.Deserialize( jsonString, typeof(LazyLoadEvent) );
   _incidentQuery = _incidentQuery.LazyOrderBy( _loadEvent );
-==== Note ====
-'OrderBy' must be called before the method 'Skip'.
-
 ==== Parameters ====
 ===== qry =====
 IQueryable query of T
@@ -38,13 +36,12 @@ IQueryable query of T (with sort applied)
 
 === Helpers.LazySkipTake( this System.Linq.IQueryable&lt;T&gt;, NSG.PrimeNG.LazyLoading.LazyLoadEvent ) ===
 Skip forward in the database and take n # of rows
+Note: 'OrderBy' must be called before the method 'Skip'.
 ==== Example ====
 This sample shows how to call this method, where _incidentQuery is IQueryable of Incident:
   JavaScriptSerializer _jsSlzr = new JavaScriptSerializer();
   _loadEvent = (LazyLoadEvent) _jsSlzr.Deserialize( jsonString, typeof(LazyLoadEvent) );
   _incidentQuery = _incidentQuery.LazySkipTake( _loadEvent );
-==== Note ====
-'OrderBy' must be called before the method 'Skip'.
 ==== Parameters ====
 ===== qry =====
 IQueryable query of T
