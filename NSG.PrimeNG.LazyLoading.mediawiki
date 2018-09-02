@@ -74,8 +74,8 @@ IQueryable query of T (with filters applied)
 
 ----
 
-=== Helpers.LazyDynamicFilterExpression``1(System.String,System.String,System.String,System.Type) ===
-A method to create an expression dynamically given a generic entity, and a propertyName, operator and value.
+=== Helpers.LazyDynamicFilterExpression&lt;TEntityt&gt;(System.String,System.String,System.String,System.Type) ===
+A private method to create an expression dynamically given a generic entity, and a propertyName, operator and value.
 
 ==== Parameters ====
 ===== propertyName =====
@@ -94,7 +94,7 @@ An expression that can be used for querying data sets
 ----
 
 === Helpers.AsType(System.String,System.Type) ===
-Extract this string value as the passed in object type
+A private method to extract this string value as the passed in object type
 ==== Parameters ====
 ===== value =====
 The value, as a string
@@ -107,13 +107,23 @@ PrimeNG structure, used by lazy loading feature.
 Class LazyLoadEvent ported from PrimeNG to this library.
 Generally, populated by the PrimeNG filter feature.
 === Properties ===
-* filters: key of the dictionary is the field name, object is value(s) and match mode  
-* first: first record #  
-* globalFilter: globalFilter, not implemented  
-* multiSortMeta: multiSortMeta, not implemented  
-* rows: # of rows to return (page size)  
-* sortField: Sort field  
-* sortOrder: 1 = asc, -1 = desc  
+==== filters ====
+Dictionary&lt;string, Object&gt;: key of the dictionary is the field name, object is value(s) and match mode  
+==== first ====
+long: first record #  
+==== globalFilter ====
+object: globalFilter, not implemented  
+==== multiSortMeta ====
+object: multiSortMeta, not implemented  
+==== rows ====
+long: number of rows to return (page size)  
+==== sortField ====
+string: Sort field  
+==== sortOrder ====
+int: 1 = asc, -1 = desc  
 
 === Methods ===
-* LazyLoadEvent.ToString: Returns a string that represents of the current object.  Overrides of default 'to string'
+==== ToString ====
+Returns a string that represents of the current object.  Overrides of default 'to string'
+
+----
