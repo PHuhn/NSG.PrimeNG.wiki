@@ -18,38 +18,36 @@ Sort this IQueryable, with:
 * sortField and
 * sortOrder 1=asc -1=desc
 Note: 'OrderBy' must be called before the method 'Skip'.
-==== Example ====
-This sample shows how to call this method, where _incidentQuery is IQueryable of Incident:
-  JavaScriptSerializer _jsSlzr = new JavaScriptSerializer();
-  _loadEvent = (LazyLoadEvent) _jsSlzr.Deserialize( jsonString, typeof(LazyLoadEvent) );
-  _incidentQuery = _incidentQuery.LazyOrderBy( _loadEvent );
 ==== Parameters ====
 ===== qry =====
 IQueryable query of T
 ===== lle =====
 PrimeNG lazy loading event (LazyLoadEvent) structure
-
 ==== Return Value ====
 IQueryable query of T (with sort applied)
+==== Example ====
+This sample shows how to call this method, where _incidentQuery is IQueryable of Incident:
+  JavaScriptSerializer _jsSlzr = new JavaScriptSerializer();
+  _loadEvent = (LazyLoadEvent) _jsSlzr.Deserialize( jsonString, typeof(LazyLoadEvent) );
+  _incidentQuery = _incidentQuery.LazyOrderBy( _loadEvent );
 
 ----
 
 === LazySkipTake( this System.Linq.IQueryable&lt;T&gt;, NSG.PrimeNG.LazyLoading.LazyLoadEvent ) ===
 Skip forward in the database and take n # of rows
 Note: 'OrderBy' must be called before the method 'Skip'.
-==== Example ====
-This sample shows how to call this method, where _incidentQuery is IQueryable of Incident:
-  JavaScriptSerializer _jsSlzr = new JavaScriptSerializer();
-  _loadEvent = (LazyLoadEvent) _jsSlzr.Deserialize( jsonString, typeof(LazyLoadEvent) );
-  _incidentQuery = _incidentQuery.LazySkipTake( _loadEvent );
 ==== Parameters ====
 ===== qry =====
 IQueryable query of T
 ===== lle =====
 PrimeNG lazy loading event (LazyLoadEvent) structure
-
 ==== Return Value ====
 IQueryable query of T (with skip/take applied)
+==== Example ====
+This sample shows how to call this method, where _incidentQuery is IQueryable of Incident:
+  JavaScriptSerializer _jsSlzr = new JavaScriptSerializer();
+  _loadEvent = (LazyLoadEvent) _jsSlzr.Deserialize( jsonString, typeof(LazyLoadEvent) );
+  _incidentQuery = _incidentQuery.LazySkipTake( _loadEvent );
 
 ----
 
@@ -58,19 +56,18 @@ IQueryable query of T (with skip/take applied)
  Filter:
   key of the dictionary is the field name,
   object is value(s) and match mode
-==== Example ====
-This sample shows how to call this method, where _incidentQuery is IQueryable of Incident:
-  JavaScriptSerializer _jsSlzr = new JavaScriptSerializer();
-  _loadEvent = (LazyLoadEvent) _jsSlzr.Deserialize( jsonString, typeof(LazyLoadEvent) );
-  _incidentQuery = _incidentQuery.LazyFilters( _loadEvent );
 ==== Parameters ====
 ===== qry =====
 IQueryable query of T
 ===== lle =====
 PrimeNG lazy loading event (LazyLoadEvent) structure
-
 ==== Return Value ====
 IQueryable query of T (with filters applied)
+==== Example ====
+This sample shows how to call this method, where _incidentQuery is IQueryable of Incident:
+  JavaScriptSerializer _jsSlzr = new JavaScriptSerializer();
+  _loadEvent = (LazyLoadEvent) _jsSlzr.Deserialize( jsonString, typeof(LazyLoadEvent) );
+  _incidentQuery = _incidentQuery.LazyFilters( _loadEvent );
 
 ----
 
