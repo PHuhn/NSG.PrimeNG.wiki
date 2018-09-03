@@ -88,7 +88,7 @@ A string representation of the value.
 The underlying type of the value
 
 ==== Return Value ====
-An expression that can be used for querying data sets
+An expression that can be used for querying data sets (Expression&lt;Func&lt;TEntity, bool&gt;&gt;)
 
 ----
 
