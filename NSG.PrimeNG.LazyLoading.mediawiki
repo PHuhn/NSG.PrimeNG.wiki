@@ -4,7 +4,7 @@ The NSG.PrimeNG.LazyLoading namespace contains a class
 used by lazy loading feature and filter features.
 The lazy loading feature allows one to return a page of data
 and combined with the filtering and sorting features gives
-a rich feature of transfering large set of data efficiently.
+a rich feature of transferring large set of data efficiently.
 == Class: Helpers ==
 Set of static helper methods,
 meant to be used as extension methods.
@@ -73,8 +73,20 @@ This sample shows how to call this method, where _incidentQuery is IQueryable of
 
 === LazyDynamicFilterExpression&lt;TEntity&gt;(System.String,System.String,System.String,System.Type) ===
 A private method to create an expression dynamically given a generic entity, and a propertyName, operator and value.
+*  '''Operators'''
+*  contains
+*  startsWith
+*  endsWith
+*  equals
+*  notEquals
+*  in
+*  lt
+*  lte
+*  gt
+*  gte
 
-Note: derived from the following: [https://stackoverflow.com/questions/2497303/how-to-specify-dynamic-field-names-in-a-linq-where-clause StackOverflow how-to-specify-dynamic-field-names-in-a-linq-where-clause]
+'''Note: '''The following mostly come from:
+[how-to-specify-dynamic-field-names-in-a-linq-where-clause](https://stackoverflow.com/questions/2497303/how-to-specify-dynamic-field-names-in-a-linq-where-clause)
 
 ==== Parameters ====
 ===== propertyName =====
@@ -90,39 +102,45 @@ The underlying type of the value
 ==== Return Value ====
 An expression that can be used for querying data sets (Expression&lt;Func&lt;TEntity, bool&gt;&gt;)
 
+
 ----
 
-=== AsType(System.String,System.Type) ===
-A private method to extract this string value as the passed in object type
-==== Parameters ====
-===== value =====
+
+==== AsType(System.String,System.Type) ====
+===== Parameters =====
+====== value ======
 The value, as a string
-===== type =====
+====== type ======
 The desired type
-==== Return Value ====
+Extract this string value as the passed in object type
+===== Return Value =====
 The value, as the specified type
+
+
+----
+
+
 == Class: LazyLoadEvent ==
 PrimeNG structure, used by lazy loading feature.
 Class LazyLoadEvent ported from PrimeNG to this library.
 Generally, populated by the PrimeNG filter feature.
-=== Properties ===
-==== filters ====
-Dictionary&lt;string, Object&gt;: key of the dictionary is the field name, object is value(s) and match mode  
+=== Fields ===
 ==== first ====
-long: first record #  
-==== globalFilter ====
-object: globalFilter, not implemented  
-==== multiSortMeta ====
-object: multiSortMeta, not implemented  
+first record #
 ==== rows ====
-long: number of rows to return (page size)  
+# of rows to return (page size)
 ==== sortField ====
-string: Sort field  
+Sort field
 ==== sortOrder ====
-int: 1 = asc, -1 = desc  
-
+1 = asc, -1 = desc
+==== multiSortMeta ====
+multiSortMeta, not implemented
+==== filters ====
+Dictionary&lt;string, Object&gt;: key of the dictionary is the field name, object is value(s) and match mode
+==== globalFilter ====
+globalFilter, not implemented
 === Methods ===
-==== ToString ====
-Returns a string that represents of the current object.  Overrides of default 'to string'
-
-----
+==== ToString() ====
+Returns a string that represents of the current object.
+Overrides of default 'to string'
+A formatted string of the object's values.
