@@ -86,7 +86,7 @@ A private method to create an expression dynamically given a generic entity, and
 *  gte
 
 '''Note: '''The following mostly come from:
-[how-to-specify-dynamic-field-names-in-a-linq-where-clause](https://stackoverflow.com/questions/2497303/how-to-specify-dynamic-field-names-in-a-linq-where-clause)
+[https://stackoverflow.com/questions/2497303/how-to-specify-dynamic-field-names-in-a-linq-where-clause HowTo-specify-dynamic-field-names-in-a-linq-where-clause]
 
 ==== Parameters ====
 ===== propertyName =====
