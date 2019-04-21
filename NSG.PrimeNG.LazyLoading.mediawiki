@@ -79,7 +79,6 @@ A private method to create an expression dynamically given a generic entity, and
 *  endsWith
 *  equals
 *  notEquals
-*  in
 *  lt
 *  lte
 *  gt
@@ -87,6 +86,7 @@ A private method to create an expression dynamically given a generic entity, and
 
 '''Note: '''The following mostly come from:
 [https://stackoverflow.com/questions/2497303/how-to-specify-dynamic-field-names-in-a-linq-where-clause HowTo-specify-dynamic-field-names-in-a-linq-where-clause]
+'''Note: '''The '''in''' operator is not handled.
 
 ==== Parameters ====
 ===== propertyName =====
