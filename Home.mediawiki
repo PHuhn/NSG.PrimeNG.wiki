@@ -7,9 +7,9 @@ This solution contains a .Net project as follows:
 # Always operate with least privileges (not as an administrator),
 # I downloaded the master zip by the '''Clone or Download''' pull-down on the root folder of NSG.PrimeNG.  I copied '''NSG.PrimeNG-master''' folder and pasted the folder to my development folder.
 # I renamed '''NSG.PrimeNG-master''' to '''NSG.PrimeNG'''.
-# From ''Windows Explorer'' clicked '''NSG.PrimeNG.sln''', and launch ''Visual Studio 2017''.  I use the Community edition.
-# From ''Visual Studio 2017'' go into each project and set the build version desired (.Net Framework 4.6.1 default).
-# From ''Visual Studio 2017'' build the solution.
+# From ''Windows Explorer'' clicked '''NSG.PrimeNG.sln''', and launch ''Visual Studio 2022''.  I use the Community edition.
+# NSG.PrimeNG project is a .Net Standard 2.1, add a reference to the NSG.PrimeNG (Microsoft say that .Net Standard can be used by .Net and .Net Core applications).
+# From ''Visual Studio 2022'' build the solution.
 # Run the unit tests.
 
 Good luck,
